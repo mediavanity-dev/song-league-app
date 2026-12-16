@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://mediavanity-dev.github.io/song-league-app/sitemap.xml
